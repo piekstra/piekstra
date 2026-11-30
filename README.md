@@ -9,6 +9,9 @@
 
 - [**Own Your Health**](https://github.com/own-your-health): command-line tools that get a household's health records out of patient portals, insurers and labs into its own Google Drive, and a web app that reads them
 - [**Huishouden**](https://github.com/huishouden): installable household apps (spending, tasks, baby) on one shared kit
+- [**Money Toolbelt**](https://github.com/money-toolbelt): unofficial command-line tools for banks, brokerages, lenders and payroll: balances, statements, tax forms and trades, with `--json` for agents
+- [**Property Toolbelt**](https://github.com/property-toolbelt): unofficial command-line tools for the places you live, rent or own: HOA portals, county property records, rental management and home insurance
+- [**Utilities Toolbelt**](https://github.com/utilities-toolbelt): unofficial command-line tools for household utilities: electric, internet, water and sewer bills, usage and payments
 - [**Open CLI Collective**](https://github.com/open-cli-collective): command-line tools and MCP servers for everyday services (Google, Slack, Atlassian, code review)
 - [**Mine Your Business**](https://github.com/mine-your-business): API clients and serverless tools for crypto and personal finance
 
