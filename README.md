@@ -7,6 +7,7 @@
 
 ## Organizations
 
+- [**Storybook Kit**](https://github.com/storybook-kit): tools for making picture books and photo books: setting words on paintings, checking print files against a printer's spec, keeping a record of each printed edition
 - [**Own Your Health**](https://github.com/own-your-health): command-line tools that get a household's health records out of patient portals, insurers and labs into its own Google Drive, and a web app that reads them
 - [**Huishouden**](https://github.com/huishouden): installable household apps (spending, tasks, baby) on one shared kit
 - [**Money Toolbelt**](https://github.com/money-toolbelt): unofficial command-line tools for banks, brokerages, lenders and payroll: balances, statements, tax forms and trades, with `--json` for agents
