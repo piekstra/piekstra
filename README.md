@@ -5,6 +5,13 @@
 - 😄 Pronouns: he/him/his
 - ⚡ Fun fact: I make latte art with my espresso every morning
 
+## Projects
+
+[![Pixoo Design Library: animated pixel-art clock faces and scenes for the Divoom Pixoo 64](assets/pixoo-design-library.jpg)](https://piekstra.github.io/divoom-64-cli/)
+
+- [**Pixoo Design Library**](https://piekstra.github.io/divoom-64-cli/): 62 free animated pixel-art clock faces and scenes for the Divoom Pixoo 64, with art versions without the clock and a synthwave soundtrack
+- [**divoom-64-cli**](https://github.com/piekstra/divoom-64-cli): the source, and an unofficial command-line tool and MCP server that puts them on the panel
+
 ## Organizations
 
 - [**Storybook Kit**](https://github.com/storybook-kit): tools for making picture books and photo books: setting words on paintings, checking print files against a printer's spec, keeping a record of each printed edition
