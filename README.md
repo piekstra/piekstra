@@ -20,7 +20,7 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 
 [![Pixoo Design Library: animated pixel-art clock faces and scenes for the Divoom Pixoo 64](assets/pixoo-design-library.gif)](https://piekstra.github.io/divoom-64-cli/)
 
-- [**Pixoo Design Library**](https://piekstra.github.io/divoom-64-cli/): 62 free animated pixel-art clock faces and scenes for the Divoom Pixoo 64, with art versions without the clock and a synthwave soundtrack
+- [**Pixoo Design Library**](https://piekstra.github.io/divoom-64-cli/): free animated pixel-art clock faces and scenes for the Divoom Pixoo 64, each with an art version without the clock and an 8-bit tune of its own
 - [**divoom-64-cli**](https://github.com/piekstra/divoom-64-cli): the source, and an unofficial command-line tool and MCP server that puts them on the panel
 
 ## Organizations
