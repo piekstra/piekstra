@@ -18,7 +18,7 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 
 - [**twapp**](https://github.com/piekstra/twapp): the macOS app I run my coding agents in. Claude Code, Codex and Antigravity sessions side by side, each with a live summary of what it's doing, the approvals and decisions it needs from me, and what it's waiting on outside itself.
 
-[![Pixoo Design Library: animated pixel-art clock faces and scenes for the Divoom Pixoo 64](assets/pixoo-design-library.jpg)](https://piekstra.github.io/divoom-64-cli/)
+[![Pixoo Design Library: animated pixel-art clock faces and scenes for the Divoom Pixoo 64](assets/pixoo-design-library.gif)](https://piekstra.github.io/divoom-64-cli/)
 
 - [**Pixoo Design Library**](https://piekstra.github.io/divoom-64-cli/): 62 free animated pixel-art clock faces and scenes for the Divoom Pixoo 64, with art versions without the clock and a synthwave soundtrack
 - [**divoom-64-cli**](https://github.com/piekstra/divoom-64-cli): the source, and an unofficial command-line tool and MCP server that puts them on the panel
