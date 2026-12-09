@@ -1,11 +1,22 @@
-### Hi there 👋
+### Hi, I'm Caleb 👋
 
-- 🔭 I’m currently working on secret projects
-- 💬 Ask me about automation, finances, developing on AWS
+Principal Software Engineer with 10+ years in systems design and architecture: insights and check-fraud products that banks offer their business customers, the partner integrations that brought them to new banking platforms, and a move of petabytes of telemetry between datacenters with no downtime.
+
+**I practice agent-first development.** Coding agents write and test the code. I start from the customer's problem, decide what's worth building, design how it fits together, and build what keeps the agents' work safe and secure: every change reviewed before it merges, checks that prove it works before it ships, and credentials that never leave the keychain. Most of what's linked below was built this way.
+
+[calebpiekstra.com](https://calebpiekstra.com) · [LinkedIn](https://www.linkedin.com/in/calebpiekstra/)
+
 - 😄 Pronouns: he/him/his
 - ⚡ Fun fact: I make latte art with my espresso every morning
 
 ## Projects
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/twapp-dark.gif">
+  <img alt="twapp, shown with made-up sessions: an overview of every agent session and what each needs, a session asking to run tests, a decision waiting on an answer, and a session waiting on a partner's support case" src="assets/twapp-light.gif">
+</picture>
+
+- [**twapp**](https://github.com/piekstra/twapp): the macOS app I run my coding agents in. Claude Code, Codex and Antigravity sessions side by side, each with a live summary of what it's doing, the approvals and decisions it needs from me, and what it's waiting on outside itself.
 
 [![Pixoo Design Library: animated pixel-art clock faces and scenes for the Divoom Pixoo 64](assets/pixoo-design-library.jpg)](https://piekstra.github.io/divoom-64-cli/)
 
@@ -14,45 +25,18 @@
 
 ## Organizations
 
-- [**Storybook Kit**](https://github.com/storybook-kit): tools for making picture books and photo books: setting words on paintings, checking print files against a printer's spec, keeping a record of each printed edition
+- [**Open CLI Collective**](https://github.com/open-cli-collective): command-line tools and MCP servers for everyday services (Google, Slack, Atlassian, code review). I co-maintain it and started its Slack, Jira, New Relic and Gmail CLIs.
 - [**Own Your Health**](https://github.com/own-your-health): command-line tools that get a household's health records out of patient portals, insurers and labs into its own Google Drive, and a web app that reads them
+- [**Storybook Kit**](https://github.com/storybook-kit): tools for making illustrated picture books, from the words to the printed book: lettering set on paintings, picture-book art drawn in code, print-file checks against a printer's spec, and a family library app to read them in
 - [**Huishouden**](https://github.com/huishouden): installable household apps (spending, tasks, baby) on one shared kit
 - [**Money Toolbelt**](https://github.com/money-toolbelt): unofficial command-line tools for banks, brokerages, lenders and payroll: balances, statements, tax forms and trades, with `--json` for agents
 - [**Property Toolbelt**](https://github.com/property-toolbelt): unofficial command-line tools for the places you live, rent or own: HOA portals, county property records, rental management and home insurance
 - [**Utilities Toolbelt**](https://github.com/utilities-toolbelt): unofficial command-line tools for household utilities: electric, internet, water and sewer bills, usage and payments
-- [**Open CLI Collective**](https://github.com/open-cli-collective): command-line tools and MCP servers for everyday services (Google, Slack, Atlassian, code review)
 - [**Mine Your Business**](https://github.com/mine-your-business): API clients and serverless tools for crypto and personal finance
 
-## Connect with me:
+## Languages
 
-[<img align="left" alt="Piekstra | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-<br/>
-<br/>
-
-### Languages and Tools:
-
-<img align="left" alt="Python" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@5.9.0/icons/python.svg" />
-<img align="left" alt="C#" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@5.9.0/icons/csharp.svg" />
-<img align="left" alt="Python" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@5.9.0/icons/java.svg" />
-<img align="left" alt="Docker" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/docker.svg" />
-<img align="left" alt="TypeScript" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/typescript.svg" />
-<img align="left" alt="React" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/react.svg" />
-<img align="left" alt="Postgres" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/postgresql.svg" />
-<img align="left" alt="Python" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@5.9.0/icons/amazonaws.svg" />
-<img align="left" alt="Python" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@5.9.0/icons/newrelic.svg" />
-<img align="left" alt="Git" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/git.svg" />
-<img align="left" alt="GitHub" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/github.svg" />
-<img align="left" alt="HTML5" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/html5.svg" />
-<img align="left" alt="JavaScript" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/javascript.svg" />
-<img align="left" alt="Node.js" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/node-dot-js.svg" />
-
-<br/>
-<br/>
-
-![Piekstra's GitHub Stats](https://github-readme-stats.vercel.app/api?username=piekstra&show_icons=true)
-
-[linkedin]: https://www.linkedin.com/in/calebpiekstra/
+Mostly Rust, TypeScript, C# (.NET) and Python; Java and Kotlin before that.
 
 ## License
 
