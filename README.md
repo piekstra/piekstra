@@ -23,10 +23,7 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 - [**Pixoo Design Library**](https://piekstra.github.io/divoom-64-cli/): free animated pixel-art clock faces and scenes for the Divoom Pixoo 64, each with an art version without the clock and an 8-bit tune of its own
 - [**divoom-64-cli**](https://github.com/piekstra/divoom-64-cli): the source, and an unofficial command-line tool and MCP server that puts them on the panel
 
-[![Story Shelf, shown with its invented sample books: a book is taken off the shelf, opened, and its pages turn](assets/story-shelf.gif)](https://storybook-kit.github.io/story-shelf/)
-
-- [**Story Shelf**](https://storybook-kit.github.io/story-shelf/): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. The demo holds invented sample books; a family's own books stay in its Google Drive and open only for the readers they are shared with
-- [**story-shelf**](https://github.com/storybook-kit/story-shelf): the source, part of [Storybook Kit](https://github.com/storybook-kit)
+- [**Story Shelf**](https://github.com/storybook-kit/story-shelf): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. A family's own books stay in its Google Drive and open only for the readers they are shared with. Part of [Storybook Kit](https://github.com/storybook-kit)
 
 ## Organizations
 
