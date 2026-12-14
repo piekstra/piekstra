@@ -18,15 +18,16 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 
 - [**twapp**](https://github.com/piekstra/twapp): the macOS app I run my coding agents in. Claude Code, Codex and Antigravity sessions side by side, each with a live summary of what it's doing, the approvals and decisions it needs from me, and what it's waiting on outside itself.
 
-[![Pixoo Design Library: animated pixel-art clock faces and scenes for the Divoom Pixoo 64](assets/pixoo-design-library.gif)](https://piekstra.github.io/divoom-64-cli/)
+[![Pixoo Design Library: animated pixel-art clock faces and scenes for the Divoom Pixoo 64](assets/pixoo-design-library.gif)](https://creator-desk.github.io/divoom-64-cli/)
 
-- [**Pixoo Design Library**](https://piekstra.github.io/divoom-64-cli/): free animated pixel-art clock faces and scenes for the Divoom Pixoo 64, each with an art version without the clock and an 8-bit tune of its own
-- [**divoom-64-cli**](https://github.com/piekstra/divoom-64-cli): the source, and an unofficial command-line tool and MCP server that puts them on the panel
+- [**Pixoo Design Library**](https://creator-desk.github.io/divoom-64-cli/): free animated pixel-art clock faces and scenes for the Divoom Pixoo 64, each with an art version without the clock and an 8-bit tune of its own
+- [**divoom-64-cli**](https://github.com/creator-desk/divoom-64-cli): the source, and an unofficial command-line tool and MCP server that puts them on the panel
 
 - [**Story Shelf**](https://github.com/storybook-kit/story-shelf): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. A family's own books stay in its Google Drive and open only for the readers they are shared with. Part of [Storybook Kit](https://github.com/storybook-kit)
 
 ## Organizations
 
+- [**Creator Desk**](https://github.com/creator-desk): tools for running a creator's channels: content planning, posting, analytics, and the command-line tools for Instagram, Facebook, Threads, YouTube, TikTok and the Divoom gallery
 - [**Open CLI Collective**](https://github.com/open-cli-collective): command-line tools and MCP servers for everyday services (Google, Slack, Atlassian, code review). I co-maintain it and started its Slack, Jira, New Relic and Gmail CLIs.
 - [**Own Your Health**](https://github.com/own-your-health): command-line tools that get a household's health records out of patient portals, insurers and labs into its own Google Drive, and a web app that reads them
 - [**Storybook Kit**](https://github.com/storybook-kit): tools for making illustrated picture books, from the words to the printed book: lettering set on paintings, picture-book art drawn in code, print-file checks against a printer's spec, and a family library app to read them in
