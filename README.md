@@ -23,6 +23,8 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 - [**Brioche Pixels**](https://briochepixels.com/): animated pixel-art clock faces and scenes for the Divoom Pixoo 64, each with an art version without the clock and an 8-bit tune of its own
 - [**divoom-64-cli**](https://github.com/creator-desk/divoom-64-cli): the source, and an unofficial command-line tool and MCP server that puts them on the panel
 
+[![Story Shelf, shown with made-up books: a wooden shelf of box sets, the Moss the Badger box opening to its six covers, and Moss and the Lost Bell lifting off the shelf, opening and turning its pages](assets/story-shelf.gif)](https://github.com/storybook-kit/story-shelf)
+
 - [**Story Shelf**](https://github.com/storybook-kit/story-shelf): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. A family's own books stay in its Google Drive and open only for the readers they are shared with. Part of [Storybook Kit](https://github.com/storybook-kit)
 
 ## Organizations
