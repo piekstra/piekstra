@@ -32,9 +32,9 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 
 - [**Huishouden**](https://huishouden-piekstra.web.app/tour/): household apps on one installable site: tasks, groceries, home, bills, spending, pets, baby, health and cars, with one calendar and to-do list across them. Free for any household, in English, Spanish and Dutch. On GitHub: [huishouden](https://github.com/huishouden)
 
-[![Story Shelf, shown with made-up books: a wooden shelf of box sets, the Moss the Badger box opening to its six covers, and Moss and the Lost Bell lifting off the shelf, opening and turning its pages](assets/story-shelf.gif)](https://github.com/storybook-kit/story-shelf)
+[![Story Shelf, shown with made-up books: a wooden shelf of box sets, the Moss the Badger box opening to its six covers, and Moss and the Lost Bell lifting off the shelf, opening and turning its pages](assets/story-shelf.gif)](https://storybook-kit.github.io/story-shelf/)
 
-- [**Story Shelf**](https://github.com/storybook-kit/story-shelf): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. A family's own books stay in its Google Drive and open only for the readers they are shared with. Part of [Storybook Kit](https://github.com/storybook-kit)
+- [**Story Shelf**](https://storybook-kit.github.io/story-shelf/): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. A family's own books stay in its Google Drive and open only for the readers they are shared with. The link opens a demo with made-up books, no sign-in. On GitHub: [story-shelf](https://github.com/storybook-kit/story-shelf), part of [Storybook Kit](https://github.com/storybook-kit)
 
 ## Organizations
 
