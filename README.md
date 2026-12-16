@@ -28,6 +28,10 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 - [**Own Your Health**](https://own-your-health.github.io/app/?demo): a household's health records in one app: what is due, which bills don't match their claims, and lab results against their ranges. The records stay in the household's own Google Drive, and the app has no server of its own. The demo is an invented household.
 - [**own-your-health/app**](https://github.com/own-your-health/app): the source
 
+[![Huishouden, shown with an invented household: today's bills and appointments, the shared calendar, groceries ticked off at the store, a baby's feed logged with one tap, and the month's spending by category](assets/huishouden.gif)](https://huishouden-piekstra.web.app/tour/)
+
+- [**Huishouden**](https://huishouden-piekstra.web.app/tour/): household apps on one installable site: tasks, groceries, home, bills, spending, pets, baby, health and cars, with one calendar and to-do list across them. Free for any household, in English, Spanish and Dutch. On GitHub: [huishouden](https://github.com/huishouden)
+
 [![Story Shelf, shown with made-up books: a wooden shelf of box sets, the Moss the Badger box opening to its six covers, and Moss and the Lost Bell lifting off the shelf, opening and turning its pages](assets/story-shelf.gif)](https://github.com/storybook-kit/story-shelf)
 
 - [**Story Shelf**](https://github.com/storybook-kit/story-shelf): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. A family's own books stay in its Google Drive and open only for the readers they are shared with. Part of [Storybook Kit](https://github.com/storybook-kit)
