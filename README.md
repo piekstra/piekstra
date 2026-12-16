@@ -23,6 +23,11 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 - [**Brioche Pixels**](https://briochepixels.com/): animated pixel-art clock faces and scenes for the Divoom Pixoo 64, each with an art version without the clock and an 8-bit tune of its own
 - [**divoom-64-cli**](https://github.com/creator-desk/divoom-64-cli): the source, and an unofficial command-line tool and MCP server that puts them on the panel
 
+[![Own Your Health, shown with an invented household: the home screen's list of what to do now, a bill that asks for more than the claims say and what to say on the call, how a hospital visit's price came down to what is owed, and a potassium result above the lab's range](assets/own-your-health.gif)](https://own-your-health.github.io/app/?demo)
+
+- [**Own Your Health**](https://own-your-health.github.io/app/?demo): a household's health records in one app: what is due, which bills don't match their claims, and lab results against their ranges. The records stay in the household's own Google Drive, and the app has no server of its own. The demo is an invented household.
+- [**own-your-health/app**](https://github.com/own-your-health/app): the source
+
 [![Story Shelf, shown with made-up books: a wooden shelf of box sets, the Moss the Badger box opening to its six covers, and Moss and the Lost Bell lifting off the shelf, opening and turning its pages](assets/story-shelf.gif)](https://github.com/storybook-kit/story-shelf)
 
 - [**Story Shelf**](https://github.com/storybook-kit/story-shelf): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. A family's own books stay in its Google Drive and open only for the readers they are shared with. Part of [Storybook Kit](https://github.com/storybook-kit)
