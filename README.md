@@ -31,9 +31,20 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 
 - [**Huishouden**](https://huishouden-piekstra.web.app/tour/): household apps on one installable site: tasks, groceries, home, bills, spending, pets, baby, health and cars, with one calendar and to-do list across them. Free for any household, in English, Spanish and Dutch. On GitHub: [huishouden](https://github.com/huishouden)
 
+<a href="https://money-toolbelt.github.io/tax-portal/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tax-portal-dark.gif">
+  <img alt="Tax workspace, shown with an invented household: the year's estimated refund, income by kind, trading gains by month, two made-up small businesses on Schedule C, and one rule's explanation with its citation" src="assets/tax-portal-light.gif">
+</picture></a>
+
+- [**Tax workspace**](https://money-toolbelt.github.io/tax-portal/): a household's tax estimate for the year, worked out in the browser by a Rust engine compiled to WebAssembly: the refund or what is owed, wages, trading gains, small businesses and rentals, each figure with the rule behind it and its citation. The data stays in the household's own Google Drive, and there is no server. The link opens a demo with an invented household, no sign-in. On GitHub: [tax-portal](https://github.com/money-toolbelt/tax-portal), [tax-engine](https://github.com/money-toolbelt/tax-engine) and [tax-collector](https://github.com/money-toolbelt/tax-collector), part of [Money Toolbelt](https://github.com/money-toolbelt)
+
 [![Story Shelf, shown with made-up books: a wooden shelf of box sets, the Moss the Badger box opening to its six covers, and Moss and the Lost Bell lifting off the shelf, opening and turning its pages](assets/story-shelf.gif)](https://storybook-kit.github.io/story-shelf/)
 
 - [**Story Shelf**](https://storybook-kit.github.io/story-shelf/): a family picture-book library you can install. Take a book off a warm wooden shelf and read it page by page. A family's own books stay in its Google Drive and open only for the readers they are shared with. The link opens a demo with made-up books, no sign-in. On GitHub: [story-shelf](https://github.com/storybook-kit/story-shelf), part of [Storybook Kit](https://github.com/storybook-kit)
+
+[![takeout-photo-search, shown with a made-up photo library: indexing a Takeout export, the people in it, a search by caption, a search by person and town, and copying every snowy photo out of the zips](assets/takeout-photo-search.gif)](https://github.com/piekstra/takeout-photo-search)
+
+- [**takeout-photo-search**](https://github.com/piekstra/takeout-photo-search): `tps` turns a Google Photos Takeout export, on disk or in Google Drive, into a local index you can search by words, date, place, person and album, and by what is seen, said and heard. It reads only the bytes it needs out of the zips, and nothing leaves the machine. The recording uses a made-up library.
 
 ## Organizations
 
