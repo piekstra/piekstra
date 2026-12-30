@@ -31,10 +31,10 @@ Principal Software Engineer with 10+ years in systems design and architecture: i
 
 - [**Huishouden**](https://huishouden-piekstra.web.app/tour/): household apps on one installable site: tasks, groceries, home, bills, spending, pets, baby, health and cars, with one calendar and to-do list across them. Free for any household, in English, Spanish and Dutch. On GitHub: [huishouden](https://github.com/huishouden)
 
-<a href="https://money-toolbelt.github.io/tax-portal/"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tax-portal-dark.gif">
   <img alt="Tax workspace, shown with an invented household: the year's estimated refund, income by kind, trading gains by month, two made-up small businesses on Schedule C, and one rule's explanation with its citation" src="assets/tax-portal-light.gif">
-</picture></a>
+</picture>
 
 - [**Tax workspace**](https://money-toolbelt.github.io/tax-portal/): a household's tax estimate for the year, worked out in the browser by a Rust engine compiled to WebAssembly: the refund or what is owed, wages, trading gains, small businesses and rentals, each figure with the rule behind it and its citation. The data stays in the household's own Google Drive, and there is no server. The link opens a demo with an invented household, no sign-in. On GitHub: [tax-portal](https://github.com/money-toolbelt/tax-portal), [tax-engine](https://github.com/money-toolbelt/tax-engine) and [tax-collector](https://github.com/money-toolbelt/tax-collector), part of [Money Toolbelt](https://github.com/money-toolbelt)
 
